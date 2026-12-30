@@ -1,72 +1,43 @@
-#  Hi there! 👋 Welcome to theplaceyoung's Profile! ✨ 
+# SoYoung Jang · 장소영
 
-Hello! I'm SoYoung Jang, a passionate programming and analyzing with interests in DX/DT(Digital Transformation) and AI(Artificial Intelligence). 
-Explore my GitHub repositories to see what I've been working on.
+**Software developer · Business owner · Licensed real estate agent in Korea**
 
-🔭 I'm currently dedicating my time to personal projects. Specifically, I'm actively engaged in the development of an image recognition system using YOLO (You Only Look Once) technology. I'm also concurrently working on a personal management app using Flutter.
+[한국어](./README.ko.md) · [Dusty Draft on GitHub](https://github.com/dusty-agent) · [LinkedIn](https://www.linkedin.com/in/theplaceyoung/) · [Email](mailto:theplaceyoung@gmail.com)
 
-🌱 As part of the learning process, I'm exploring the depths of Flutter for app development and continually improving my skills in image recognition technologies.
+I build software for the businesses I run. At [Dusty Draft](https://dustydraft.com/), I turn Korean real estate news and public notices into video briefings. At [Exotic Ordinary](https://exoticordinary.com/), I build tools that help people design jewelry and find music for a space.
 
-👯 I'm open to collaboration with fellow developers who share an interest in Flutter or image recognition. If you have any exciting ideas or want to contribute to the projects, let's collaborate!
+I studied electrical and electronic engineering at Yonsei University. I’ve designed enterprise storage systems, developed statistical process control software and explored machine learning applications for manufacturing. In 2019, I [started Exotic Ordinary](https://dustydraft.com/company).
 
-🤔 While working on these projects, I am open to receiving any help, advice, or suggestions that can enhance the quality and functionality of the image recognition system and personal management app.
+## Selected work · 2026
 
-💬 Feel free to reach out if you have any questions related to Flutter, image recognition, or if you want to discuss potential collaboration opportunities.
+### [AssetPicker](https://github.com/dusty-agent/assetpicker) · Real estate reporting
 
-📫 You can contact me through your preferred method or your GitHub profile.
+**Do two notices with the same title describe the same project?** A title like “Housing Construction Plan Approval” tells you very little about the site. For Development Update, I built a [notice filter](https://github.com/dusty-agent/assetpicker/blob/main/app/development/selector.py) that checks the source, notice number and title, then compares similar events using project names and locations when available.
 
-😄 Pronouns: She/Her
+- **[AP Daily](https://github.com/dusty-agent/assetpicker/tree/main/app/daily)** turns RSS articles into narrated news videos. My [caption uploader](https://github.com/dusty-agent/assetpicker/blob/main/app/youtube/captions.py) recognizes SRT files in 19 languages and skips tracks already on YouTube.
+- **[Market Reader](https://github.com/dusty-agent/market-reader-mvp)** turns exchange rates and lending rates into short videos. To handle weekends and holidays, the [collector](https://github.com/dusty-agent/market-reader-mvp/blob/main/collectors.py) compares the two most recent dates with published exchange rates.
 
-⚡ Fun fact: Despite being engaged in self-driven projects currently, I'm curious to learn how others manage personal and professional tasks, which might inspire future enhancements in my personal management app.
+[Watch AssetPicker on YouTube](https://www.youtube.com/@assetpicker)
 
-## Languages and Tools
-<img src="https://www.python.org/static/community_logos/python-powered-h-50x65.png" width="50" height="50" /><img src="https://github.com/theplaceyoung/theplaceyoung/assets/48339423/9468e7b2-2834-4044-ad06-8174d0bd3382" width="50" height="50" /><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Wordpress.svg" width="50" height="50" /><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Windows-Dark.svg" width="50" height="50" /><img src="https://github.com/tandpfun/skill-icons/raw/main/icons/Figma-Dark.svg" width="50" height="50" />
+### [Exotic Ordinary](https://exoticordinary.com/studio) · Bespoke Jewelry Studio
 
-## Featured Projects - TBD
+A ring needs a band style and size. A necklace needs a chain style and length. I built a [design form](https://github.com/dusty-agent/exotic/blob/main/app/studio/page.tsx) that changes with the piece and turns the customer's choices into an order sheet they can review before contacting the studio.
 
-<!-- ### [Project Name 1](Link to Project 1)
-Short description of Project 1.
+I filed a Korean patent application for computer-assisted jewelry design in October 2024. It was published in May 2026 as [KR20260064202A](https://patents.google.com/patent/KR20260064202A/ko).
 
-### [Project Name 2](Link to Project 2)
-Short description of Project 2.
+### [Exotic Lounge](https://exoticordinary.com/lounge) · Atmosphere Finder
 
-### [Project Name 3](Link to Project 3)
-Short description of Project 3. -->
+I built a [music finder](https://github.com/dusty-agent/exotic/blob/main/public/lounge-finder/index.html) for listeners who start with a scene in mind. Choose a café at sunset, then add weather, mood or genre. When nothing matches every selected filter, the finder ranks alternatives by how many conditions they meet.
 
-## Technologies I Work With - TBD
+## Tools in practice
 
-<!-- - Flutter
-- C++
-- Python
-- JavaScript
-- Kotlin
-- TypeScript
-- Java -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="27" height="27"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="27" height="27"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" width="27" height="27"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="27" height="27"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="27" height="27"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="27" height="27"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" width="27" height="27"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring" width="27" height="27">
 
-## Areas of Interest
+| Area | Tools and examples |
+| --- | --- |
+| Data and APIs | Python, FastAPI · [Parcel history API with synthetic data](https://github.com/dusty-agent/asset-provenance-api) |
+| Media automation | OpenAI Responses API, text-to-speech, Playwright, FFmpeg, YouTube Data API |
+| Web and app interfaces | TypeScript, Next.js, JavaScript, Flutter, Dart · [Korean and English localization](https://github.com/theplaceyoung/draft-home/tree/main/lib) |
+| Manufacturing | Spring Framework, manufacturing execution systems (MES), statistical process control (SPC) |
 
-- Machine Learning/Deep Learning
-  : Specialized in image recognition and object detection. Currently leveraging YOLO for image recognition projects and actively involved in research and development in this domain.
-- Computer Vision
-  : Possess a deep understanding and hands-on experience in image processing and computer vision technologies. Currently developing an image editor app using Flutter, emphasizing computer vision applications. 
-- Web/APP Development
-  : Enthusiastic about both mobile app development using Flutter and web development. Actively working on a personal management app using Flutter, with a strong emphasis on personal preferences and user-centric design.
-- Industry 4.0
-  : Fascinated by the digital transformation and innovation in the manufacturing industry. Researching core technologies and solutions of Industry 4.0 and aiming to apply them to real-world projects.
-- Data Analysis/Statistics
-  : Applying statistical and data analysis techniques for data-driven decision-making. Collaborating with businesses to create value through insightful data analysis.
-- Prompt Engineering
-  : Engaged in the exploration and application of prompt engineering techniques to enhance natural language processing and machine learning models.
-- Synergy with Business
-  : Seeking harmonious collaboration between technology and business. Passionate about translating technical achievements into tangible business value.
-
-## How to Reach Me
-
-- LinkedIn: https://www.linkedin.com/in/theplaceyoung/
-- Email: theplaceyoung@gmail.com
-
-## Let's Connect!
-
-Feel free to explore my repositories and connect with me. I'm open to collaboration and always excited to learn and share knowledge!
-
-**Happy coding!** 🚀
+I'm interested in computer vision for manufacturing, public records and real estate data. [Get in touch](mailto:theplaceyoung@gmail.com) if you're working on a similar problem.
