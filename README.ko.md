@@ -2,7 +2,7 @@
 
 **소프트웨어 개발자 · 사업 운영자 · 공인중개사**
 
-[English](./README.md) · [Dusty Draft GitHub](https://github.com/dusty-agent) · [LinkedIn](https://www.linkedin.com/in/theplaceyoung/) · [이메일](mailto:theplaceyoung@gmail.com)
+[English](./README.md) · [Dusty Draft GitHub](https://github.com/dusty-agent) · [LinkedIn](https://www.linkedin.com/in/thebestsoyoung/) · [이메일](mailto:theplaceyoung@gmail.com)
 
 제가 운영하는 사업에 필요한 소프트웨어를 직접 만듭니다. [Dusty Draft](https://dustydraft.com/)에서는 부동산 뉴스와 공공기관 고시를 영상 브리핑으로 만들고, [Exotic Ordinary](https://exoticordinary.com/)에서는 고객이 주얼리를 디자인하고 공간에 어울리는 음악을 찾을 수 있는 도구를 개발합니다.
 
