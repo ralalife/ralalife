@@ -2,7 +2,7 @@
 
 **Software developer · Business owner · Licensed real estate agent in Korea**
 
-[한국어](./README.ko.md) · [Dusty Draft on GitHub](https://github.com/dusty-agent) · [LinkedIn](https://www.linkedin.com/in/theplaceyoung/) · [Email](mailto:theplaceyoung@gmail.com)
+[한국어](./README.ko.md) · [Dusty Draft on GitHub](https://github.com/dusty-agent) · [LinkedIn](https://www.linkedin.com/in/thebestsoyoung/) · [Email](mailto:theplaceyoung@gmail.com)
 
 I build software for the businesses I run. At [Dusty Draft](https://dustydraft.com/), I turn Korean real estate news and public notices into video briefings. At [Exotic Ordinary](https://exoticordinary.com/), I build tools that help people design jewelry and find music for a space.
 
